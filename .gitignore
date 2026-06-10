@@ -1,0 +1,47 @@
+# Virtual environments
+venv/
+master/venv/
+storage_node/venv/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+.env.*
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local data folders
+data/
+storage_node/data/
+master/data/
+
+# Docker generated data / volumes if created locally
+mongodb_data/
+storage_node_1_data/
+storage_node_2_data/
+storage_node_3_data/
+storage_node_4_data/
+
+# Generated files later
+uploads/
+downloads/
+chunks/
+demo/downloaded_*
+demo/output_*
+demo/*.tmp
